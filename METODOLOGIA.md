@@ -1,12 +1,12 @@
 # Metodologia
 
-Desempenho do saneamento de Belém entre os municípios da Região Norte, avaliado com DEMATEL, BWM e MULTIMOORA. Os cálculos estão em [`analise_saneamento_belem.ipynb`](analise_saneamento_belem.ipynb).
+Desempenho do saneamento de Belém entre os municípios da Região Norte, avaliado com DEMATEL, BWM e MULTIMOORA. Os cálculos estão em [`notebook/analise_saneamento_belem.ipynb`](notebook/analise_saneamento_belem.ipynb).
 
 ## 1. Desenho da pesquisa
 
 O estudo segue a sequência da Fig. 1. Um formulário online coletou os julgamentos dos especialistas para o DEMATEL e o BWM. O DEMATEL gera a proeminência de cada critério e o BWM gera os pesos. O produto dos dois dá os pesos integrados, que o MULTIMOORA usa junto com a matriz de desempenho. O resultado foi comparado com o Ranking do Saneamento do Instituto Trata Brasil e submetido a testes de robustez.
 
-![Desenho da pesquisa](../artigo/figuras/fig1_framework.png)
+![Desenho da pesquisa](artigo/figuras/fig1_framework.png)
 
 **Fig. 1.** Desenho da pesquisa. C6 e C7 entram só na análise causal; o ranking usa C1–C5.
 
@@ -58,7 +58,7 @@ A Tabela 2 mostra a matriz de desempenho. Como o indicador de tratamento é calc
 
 ᵃ Valor publicado 107,90%, limitado a 100%. Posição Trata Brasil: entre os dez municípios (posição nacional entre parênteses). Fontes: SINISA 2024 via [3]; IBGE [24, 25].
 
-Arquivos: [`../dados/matriz_desempenho_sinisa2024.csv`](../dados/matriz_desempenho_sinisa2024.csv) e [`../dados/contexto_ibge.csv`](../dados/contexto_ibge.csv).
+Arquivos: [`dados/matriz_desempenho_sinisa2024.csv`](dados/matriz_desempenho_sinisa2024.csv) e [`dados/contexto_ibge.csv`](dados/contexto_ibge.csv).
 
 ## 3. Painel de especialistas
 
@@ -69,7 +69,7 @@ Um formulário online, aberto em novembro de 2026, apresentou os critérios e co
 
 O formulário pedia os vetores completos *melhor-sobre-outros* e *outros-sobre-pior*, então a comparação melhor-sobre-pior foi respondida duas vezes.
 
-Responderam cinco pessoas: três de universidades ou pesquisa e duas de movimentos sociais ou da sociedade civil. Quatro declararam menos de dois anos de experiência com saneamento e uma declarou de seis a dez anos. Nomes e e-mails foram retirados antes da análise, e os respondentes são identificados como E1 a E5, na ordem de envio ([`../dados/respostas_painel_anonimizado.csv`](../dados/respostas_painel_anonimizado.csv)).
+Responderam cinco pessoas: três de universidades ou pesquisa e duas de movimentos sociais ou da sociedade civil. Quatro declararam menos de dois anos de experiência com saneamento e uma declarou de seis a dez anos. Nomes e e-mails foram retirados antes da análise, e os respondentes são identificados como E1 a E5, na ordem de envio ([`dados/respostas_painel_anonimizado.csv`](dados/respostas_painel_anonimizado.csv)).
 
 As matrizes individuais do DEMATEL foram agregadas pela média aritmética antes do cálculo da matriz de influência total. Os pesos individuais do BWM também foram agregados pela média aritmética, e a média geométrica foi testada como alternativa.
 
@@ -82,11 +82,15 @@ A qualidade das respostas foi avaliada por quatro indicadores:
 
 ## 4. DEMATEL
 
-Seja $A = [a_{ij}]$ a matriz de influência direta, em que $a_{ij} \in \{0, 1, 2, 3, 4\}$ indica o quanto o critério $i$ influencia o critério $j$ (0: nenhuma; 4: muito alta), com $a_{ii} = 0$. A matriz é normalizada pela maior soma de linha ou coluna (Eq. 1). A matriz de influência total $T$ soma todos os caminhos diretos e indiretos (Eq. 2) [7].
+Seja $A = [a_{ij}]$ a matriz de influência direta, em que $a_{ij} \in \lbrace 0, 1, 2, 3, 4 \rbrace$ indica o quanto o critério $i$ influencia o critério $j$ (0: nenhuma; 4: muito alta), com $a_{ii} = 0$. A matriz é normalizada pela maior soma de linha ou coluna (Eq. 1). A matriz de influência total $T$ soma todos os caminhos diretos e indiretos (Eq. 2) [7].
 
-$$s = \max\left(\max_i \sum_j a_{ij},\ \max_j \sum_i a_{ij}\right), \qquad X = \frac{A}{s} \tag{1}$$
+```math
+s = \max\left(\max_i \sum_j a_{ij},\ \max_j \sum_i a_{ij}\right), \qquad X = \frac{A}{s} \tag{1}
+```
 
-$$T = X(I - X)^{-1} \tag{2}$$
+```math
+T = X(I - X)^{-1} \tag{2}
+```
 
 Para cada critério, a influência exercida $D_i$ é a soma da linha de $T$ e a influência recebida $R_i$ é a soma da coluna (Eq. 3):
 
@@ -95,19 +99,27 @@ Para cada critério, a influência exercida $D_i$ é a soma da linha de $T$ e a 
 
 O mapa causal mantém as relações com $t_{ij}$ acima do limiar $\alpha$, que é a média de $T$ (Eq. 4).
 
-$$D_i = \sum_j t_{ij}, \qquad R_i = \sum_j t_{ji} \tag{3}$$
+```math
+D_i = \sum_j t_{ij}, \qquad R_i = \sum_j t_{ji} \tag{3}
+```
 
-$$\alpha = \frac{1}{n^2} \sum_{i=1}^{n} \sum_{j=1}^{n} t_{ij} \tag{4}$$
+```math
+\alpha = \frac{1}{n^2} \sum_{i=1}^{n} \sum_{j=1}^{n} t_{ij} \tag{4}
+```
 
 ## 5. BWM (Best-Worst Method)
 
 Dados o melhor critério $B$, o pior critério $W$, as comparações melhor-sobre-outros $a_{Bj}$ e as comparações outros-sobre-pior $a_{jW}$, o modelo linear de Rezaei [10] encontra os pesos que minimizam o maior desvio $\xi^L$ (Eq. 5).
 
-$$\min\ \xi^L \quad \text{s.a.} \quad |w_B - a_{Bj} w_j| \le \xi^L,\quad |w_j - a_{jW} w_W| \le \xi^L,\quad \sum_j w_j = 1,\quad w_j \ge 0,\quad \forall j \tag{5}$$
+```math
+\min\ \xi^L \quad \text{s.a.} \quad |w_B - a_{Bj} w_j| \le \xi^L,\quad |w_j - a_{jW} w_W| \le \xi^L,\quad \sum_j w_j = 1,\quad w_j \ge 0,\quad \forall j \tag{5}
+```
 
 A consistência foi medida pela razão baseada nas entradas (Eq. 6) e comparada com os limiares de Liang *et al.* [12]. Para sete critérios, esses limiares vão de 0,1294 ($a_{BW} = 3$) a 0,3403 ($a_{BW} = 9$).
 
-$$CR^I = \max_j \frac{|a_{Bj}\, a_{jW} - a_{BW}|}{a_{BW}^2 - a_{BW}} \tag{6}$$
+```math
+CR^I = \max_j \frac{|a_{Bj}\, a_{jW} - a_{BW}|}{a_{BW}^2 - a_{BW}} \tag{6}
+```
 
 Regras adotadas:
 
@@ -119,7 +131,9 @@ Regras adotadas:
 
 O BWM expressa a importância de cada indicador na avaliação, enquanto o DEMATEL mede o quanto o indicador participa do sistema. Seguindo a versão anterior deste estudo, o peso BWM de cada critério do ranking foi multiplicado pela sua proeminência no DEMATEL 7 × 7 e renormalizado (Eq. 7). Assim, os critérios de contexto influenciam os pesos por meio da proeminência dos critérios de serviço, sem entrar no ranking.
 
-$$w_j' = \frac{w_j\,(D_j + R_j)}{\sum_{k=1}^{5} w_k\,(D_k + R_k)} \tag{7}$$
+```math
+w_j' = \frac{w_j\,(D_j + R_j)}{\sum_{k=1}^{5} w_k\,(D_k + R_k)} \tag{7}
+```
 
 ## 7. MULTIMOORA
 
@@ -129,13 +143,21 @@ Seja $x_{ij}$ o desempenho do município $i$ no critério $j$, e sejam $\mathcal
 - **Ponto de referência (RP):** Eq. 10, em que $r_j$ é o melhor valor ponderado observado no critério $j$; quanto menor, melhor.
 - **Forma multiplicativa completa (FMF):** Eq. 11; quanto maior, melhor.
 
-$$x_{ij}^* = \frac{x_{ij}}{\sqrt{\sum_{i} x_{ij}^2}} \tag{8}$$
+```math
+x_{ij}^* = \frac{x_{ij}}{\sqrt{\sum_{i} x_{ij}^2}} \tag{8}
+```
 
-$$y_i = \sum_{j \in \mathcal{B}} w_j x_{ij}^* - \sum_{j \in \mathcal{C}} w_j x_{ij}^* \tag{9}$$
+```math
+y_i = \sum_{j \in \mathcal{B}} w_j x_{ij}^* - \sum_{j \in \mathcal{C}} w_j x_{ij}^* \tag{9}
+```
 
-$$d_i = \max_j \left| r_j - w_j x_{ij}^* \right| \tag{10}$$
+```math
+d_i = \max_j \left| r_j - w_j x_{ij}^* \right| \tag{10}
+```
 
-$$U_i = \frac{\prod_{j \in \mathcal{B}} x_{ij}^{\,w_j}}{\prod_{j \in \mathcal{C}} x_{ij}^{\,w_j}} \tag{11}$$
+```math
+U_i = \frac{\prod_{j \in \mathcal{B}} x_{ij}^{\,w_j}}{\prod_{j \in \mathcal{C}} x_{ij}^{\,w_j}} \tag{11}
+```
 
 Cada perspectiva tem um viés próprio:
 
@@ -149,7 +171,9 @@ As três ordens foram consolidadas por dominância par a par: o município $i$ d
 
 A ordem final foi comparada com a ordem dos mesmos dez municípios no ranking de 2026 pelo coeficiente de Spearman (Eq. 12), em que $\delta_i$ é a diferença entre as duas posições do município $i$, e pelo $\tau$ de Kendall.
 
-$$\rho = 1 - \frac{6 \sum_i \delta_i^2}{n(n^2 - 1)} \tag{12}$$
+```math
+\rho = 1 - \frac{6 \sum_i \delta_i^2}{n(n^2 - 1)} \tag{12}
+```
 
 Não se espera concordância perfeita, porque a nota do Trata Brasil é construída com nove indicadores, metas fixas e pesos próprios [3]. Para separar o efeito do método do efeito dos indicadores, as regras oficiais de pontuação foram aplicadas aos seis indicadores disponíveis para os dez municípios: atendimento total de água e de esgoto, tratamento, investimento total e os dois indicadores de perdas, que somam 70% do peso oficial.
 
@@ -165,11 +189,11 @@ Os testes de robustez cobriram os pesos, o painel e os critérios:
 
 Por fim, os cenários de melhoria para Belém alteraram apenas os valores de Belém e recalcularam o modelo inteiro. Isso é necessário porque uma mudança em um município altera a normalização e o ponto de referência de todos os outros.
 
-Os resultados de cada etapa estão em [`../resultados/`](../resultados/).
+Os resultados de cada etapa estão em [`resultados/`](resultados/).
 
 ## 9. Implementação
 
-Todos os cálculos foram implementados em Python com NumPy [26], SciPy [27], pandas [28] e Matplotlib [29]. O modelo linear do BWM foi resolvido com o solver HiGHS [30] via SciPy. O notebook [`analise_saneamento_belem.ipynb`](analise_saneamento_belem.ipynb) e a planilha com fórmulas [`../planilhas/calculos_saneamento_belem.xlsx`](../planilhas/calculos_saneamento_belem.xlsx) reproduzem todas as tabelas e figuras.
+Todos os cálculos foram implementados em Python com NumPy [26], SciPy [27], pandas [28] e Matplotlib [29]. O modelo linear do BWM foi resolvido com o solver HiGHS [30] via SciPy. O notebook [`notebook/analise_saneamento_belem.ipynb`](notebook/analise_saneamento_belem.ipynb) e a planilha com fórmulas [`planilhas/calculos_saneamento_belem.xlsx`](planilhas/calculos_saneamento_belem.xlsx) reproduzem todas as tabelas e figuras.
 
 ## Referências
 
