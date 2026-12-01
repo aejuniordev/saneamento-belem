@@ -1,0 +1,1241 @@
+{
+ "dematel_pct_3ou4": 0.7238095238095238,
+ "dematel_pct_4": 0.5523809523809524,
+ "dematel_media_geral": 3.142857142857143,
+ "cr_min": 0.5,
+ "cr_max": 2.0,
+ "limiar_max_7": 0.3403,
+ "n_consistentes": 0,
+ "dem_s": 20.0,
+ "dem_alfa": 2.365778050204872,
+ "dem_raio": 0.9430636828836774,
+ "dem_n_acima": 23,
+ "dem_razao_DR": 1.0820580426070605,
+ "rho_celulas_ilustr_painel": 0.09214416866941195,
+ "w_int": {
+  "C1": 0.22324791579277464,
+  "C2": 0.2069688868353996,
+  "C3": 0.20107042209903425,
+  "C4": 0.2266032459697227,
+  "C5": 0.14210952930306883
+ },
+ "w_bwm7": {
+  "C1": 0.1610720410841986,
+  "C2": 0.14645777616425684,
+  "C3": 0.13995958121840846,
+  "C4": 0.1698971005958093,
+  "C5": 0.09846740311973216,
+  "C6": 0.06612634545627913,
+  "C7": 0.21801975236131557
+ },
+ "w_bwm5": {
+  "C1": 0.22500686326238137,
+  "C2": 0.20459171308245272,
+  "C3": 0.19551416956968076,
+  "C4": 0.23733488087142976,
+  "C5": 0.13755237321405545
+ },
+ "w_il_int": {
+  "C1": 0.19087119170078534,
+  "C2": 0.4434220985369849,
+  "C3": 0.15189830127068768,
+  "C4": 0.040887765360686536,
+  "C5": 0.17292064313085542
+ },
+ "mm": {
+  "Palmas": {
+   "y (SR)": 0.3446332779333061,
+   "pos SR": 1.0,
+   "d (PR)": 0.04113421110827534,
+   "pos PR": 1.0,
+   "U (FMC)": 15.197801846628233,
+   "pos FMC": 1.0,
+   "vitórias": 9.0,
+   "posição final": 1.0,
+   "Trata Brasil (entre os 10)": 1.0,
+   "Trata Brasil (nacional)": 40.0
+  },
+  "Boa Vista": {
+   "y (SR)": 0.3074479909344488,
+   "pos SR": 2.0,
+   "d (PR)": 0.0584294187836554,
+   "pos PR": 2.0,
+   "U (FMC)": 12.179676367421829,
+   "pos FMC": 2.0,
+   "vitórias": 8.0,
+   "posição final": 2.0,
+   "Trata Brasil (entre os 10)": 2.0,
+   "Trata Brasil (nacional)": 41.0
+  },
+  "Manaus": {
+   "y (SR)": 0.17486469677927727,
+   "pos SR": 3.0,
+   "d (PR)": 0.10580892011262563,
+   "pos PR": 6.0,
+   "U (FMC)": 8.933785220284008,
+   "pos FMC": 3.0,
+   "vitórias": 7.0,
+   "posição final": 3.0,
+   "Trata Brasil (entre os 10)": 3.0,
+   "Trata Brasil (nacional)": 82.0
+  },
+  "Ananindeua": {
+   "y (SR)": 0.10482292219085403,
+   "pos SR": 6.0,
+   "d (PR)": 0.0996428991270414,
+   "pos PR": 3.0,
+   "U (FMC)": 6.9104520930391455,
+   "pos FMC": 7.0,
+   "vitórias": 4.0,
+   "posição final": 6.0,
+   "Trata Brasil (entre os 10)": 4.0,
+   "Trata Brasil (nacional)": 91.0
+  },
+  "Macapá": {
+   "y (SR)": 0.13142291298438796,
+   "pos SR": 4.0,
+   "d (PR)": 0.11602487572629809,
+   "pos PR": 8.0,
+   "U (FMC)": 7.415747518863057,
+   "pos FMC": 5.0,
+   "vitórias": 5.0,
+   "posição final": 5.0,
+   "Trata Brasil (entre os 10)": 5.0,
+   "Trata Brasil (nacional)": 93.0
+  },
+  "Belém": {
+   "y (SR)": 0.1141613820011403,
+   "pos SR": 5.0,
+   "d (PR)": 0.10283552777068836,
+   "pos PR": 5.0,
+   "U (FMC)": 7.480364794078994,
+   "pos FMC": 4.0,
+   "vitórias": 6.0,
+   "posição final": 4.0,
+   "Trata Brasil (entre os 10)": 6.0,
+   "Trata Brasil (nacional)": 94.0
+  },
+  "Parauapebas": {
+   "y (SR)": 0.09604140246717843,
+   "pos SR": 7.0,
+   "d (PR)": 0.10733844088860844,
+   "pos PR": 7.0,
+   "U (FMC)": 7.0866231916127385,
+   "pos FMC": 6.0,
+   "vitórias": 3.0,
+   "posição final": 7.0,
+   "Trata Brasil (entre os 10)": 7.0,
+   "Trata Brasil (nacional)": 96.0
+  },
+  "Rio Branco": {
+   "y (SR)": 0.07062699551616848,
+   "pos SR": 8.0,
+   "d (PR)": 0.10077468770103015,
+   "pos PR": 4.0,
+   "U (FMC)": 5.470100513773336,
+   "pos FMC": 8.0,
+   "vitórias": 2.0,
+   "posição final": 8.0,
+   "Trata Brasil (entre os 10)": 8.0,
+   "Trata Brasil (nacional)": 98.0
+  },
+  "Porto Velho": {
+   "y (SR)": 0.04317353393141187,
+   "pos SR": 9.0,
+   "d (PR)": 0.12543392559381286,
+   "pos PR": 9.0,
+   "U (FMC)": 4.716740418672494,
+   "pos FMC": 9.0,
+   "vitórias": 1.0,
+   "posição final": 9.0,
+   "Trata Brasil (entre os 10)": 9.0,
+   "Trata Brasil (nacional)": 99.0
+  },
+  "Santarém": {
+   "y (SR)": -0.002697650892059776,
+   "pos SR": 10.0,
+   "d (PR)": 0.13357839915913364,
+   "pos PR": 10.0,
+   "U (FMC)": 3.1046570039805848,
+   "pos FMC": 10.0,
+   "vitórias": 0.0,
+   "posição final": 10.0,
+   "Trata Brasil (entre os 10)": 10.0,
+   "Trata Brasil (nacional)": 100.0
+  }
+ },
+ "mm_empate_vitorias": false,
+ "belem_V": {
+  "C1": 0.08256187379665524,
+  "C2": 0.038042670424335706,
+  "C3": 0.034187160797850426,
+  "C4": 0.0850416315087918,
+  "C5": 0.044411308491090734
+ },
+ "ref": {
+  "C1": 0.09178431036840681,
+  "C2": 0.13851626852960539,
+  "C3": 0.13702268856853878,
+  "C4": 0.03807834246662319,
+  "C5": 0.08284298165272871
+ },
+ "rho_base": 0.9515151515151514,
+ "p_rho": 2.279854920641689e-05,
+ "tau_base": 0.8666666666666666,
+ "p_tau": 0.00011518959435626102,
+ "rho_itb_parcial": 0.9878787878787878,
+ "itb_parcial_pos": {
+  "Palmas": 1,
+  "Boa Vista": 2,
+  "Manaus": 3,
+  "Ananindeua": 4,
+  "Macapá": 6,
+  "Belém": 5,
+  "Parauapebas": 7,
+  "Rio Branco": 8,
+  "Porto Velho": 9,
+  "Santarém": 10
+ },
+ "w7_int": {
+  "C1": 0.16083582169915753,
+  "C2": 0.14910782419680174,
+  "C3": 0.14485835821962584,
+  "C4": 0.16325312214366577,
+  "C5": 0.10238081209212938,
+  "C6": 0.06692701205403828,
+  "C7": 0.21263704959458135
+ },
+ "sens": {
+  "Base: integrado (painel)": {
+   "pos": {
+    "Palmas": 1,
+    "Boa Vista": 2,
+    "Manaus": 3,
+    "Ananindeua": 6,
+    "Macapá": 5,
+    "Belém": 4,
+    "Parauapebas": 7,
+    "Rio Branco": 8,
+    "Porto Velho": 9,
+    "Santarém": 10
+   },
+   "rho": 0.9515151515151514
+  },
+  "Só BWM (sem D+R)": {
+   "pos": {
+    "Palmas": 1,
+    "Boa Vista": 2,
+    "Manaus": 3,
+    "Ananindeua": 6,
+    "Macapá": 5,
+    "Belém": 4,
+    "Parauapebas": 7,
+    "Rio Branco": 8,
+    "Porto Velho": 9,
+    "Santarém": 10
+   },
+   "rho": 0.9515151515151514
+  },
+  "Pesos iguais": {
+   "pos": {
+    "Palmas": 1,
+    "Boa Vista": 2,
+    "Manaus": 3,
+    "Ananindeua": 6,
+    "Macapá": 4,
+    "Belém": 5,
+    "Parauapebas": 7,
+    "Rio Branco": 8,
+    "Porto Velho": 9,
+    "Santarém": 10
+   },
+   "rho": 0.9636363636363635
+  },
+  "Só pesquisadores (E1, E3, E5)": {
+   "pos": {
+    "Palmas": 1,
+    "Boa Vista": 2,
+    "Manaus": 3,
+    "Ananindeua": 7,
+    "Macapá": 6,
+    "Belém": 4,
+    "Parauapebas": 5,
+    "Rio Branco": 8,
+    "Porto Velho": 9,
+    "Santarém": 10
+   },
+   "rho": 0.8909090909090909
+  },
+  "Média geométrica dos pesos": {
+   "pos": {
+    "Palmas": 1,
+    "Boa Vista": 2,
+    "Manaus": 3,
+    "Ananindeua": 6,
+    "Macapá": 5,
+    "Belém": 4,
+    "Parauapebas": 7,
+    "Rio Branco": 8,
+    "Porto Velho": 9,
+    "Santarém": 10
+   },
+   "rho": 0.9515151515151514
+  },
+  "Sem E1": {
+   "pos": {
+    "Palmas": 1,
+    "Boa Vista": 2,
+    "Manaus": 3,
+    "Ananindeua": 6,
+    "Macapá": 5,
+    "Belém": 4,
+    "Parauapebas": 7,
+    "Rio Branco": 8,
+    "Porto Velho": 9,
+    "Santarém": 10
+   },
+   "rho": 0.9515151515151514
+  },
+  "Sem E2": {
+   "pos": {
+    "Palmas": 1,
+    "Boa Vista": 2,
+    "Manaus": 3,
+    "Ananindeua": 7,
+    "Macapá": 6,
+    "Belém": 4,
+    "Parauapebas": 5,
+    "Rio Branco": 8,
+    "Porto Velho": 9,
+    "Santarém": 10
+   },
+   "rho": 0.8909090909090909
+  },
+  "Sem E3": {
+   "pos": {
+    "Palmas": 1,
+    "Boa Vista": 2,
+    "Manaus": 3,
+    "Ananindeua": 6,
+    "Macapá": 4,
+    "Belém": 5,
+    "Parauapebas": 7,
+    "Rio Branco": 8,
+    "Porto Velho": 9,
+    "Santarém": 10
+   },
+   "rho": 0.9636363636363635
+  },
+  "Sem E4": {
+   "pos": {
+    "Palmas": 1,
+    "Boa Vista": 2,
+    "Manaus": 3,
+    "Ananindeua": 6,
+    "Macapá": 5,
+    "Belém": 4,
+    "Parauapebas": 7,
+    "Rio Branco": 8,
+    "Porto Velho": 9,
+    "Santarém": 10
+   },
+   "rho": 0.9515151515151514
+  },
+  "Sem E5": {
+   "pos": {
+    "Palmas": 1,
+    "Boa Vista": 2,
+    "Manaus": 3,
+    "Ananindeua": 6,
+    "Macapá": 4,
+    "Belém": 5,
+    "Parauapebas": 7,
+    "Rio Branco": 8,
+    "Porto Velho": 9,
+    "Santarém": 10
+   },
+   "rho": 0.9636363636363635
+  },
+  "Ilustrativo anterior (5 critérios)": {
+   "pos": {
+    "Palmas": 1,
+    "Boa Vista": 2,
+    "Manaus": 3,
+    "Ananindeua": 6,
+    "Macapá": 7,
+    "Belém": 4,
+    "Parauapebas": 5,
+    "Rio Branco": 8,
+    "Porto Velho": 9,
+    "Santarém": 10
+   },
+   "rho": 0.9030303030303028
+  },
+  "7 critérios: PIB benefício, população custo": {
+   "pos": {
+    "Palmas": 1,
+    "Boa Vista": 2,
+    "Manaus": 9,
+    "Ananindeua": 5,
+    "Macapá": 4,
+    "Belém": 7,
+    "Parauapebas": 3,
+    "Rio Branco": 6,
+    "Porto Velho": 8,
+    "Santarém": 10
+   },
+   "rho": 0.6363636363636362
+  },
+  "7 critérios: PIB benefício, população benefício": {
+   "pos": {
+    "Palmas": 2,
+    "Boa Vista": 3,
+    "Manaus": 1,
+    "Ananindeua": 6,
+    "Macapá": 5,
+    "Belém": 4,
+    "Parauapebas": 7,
+    "Rio Branco": 8,
+    "Porto Velho": 9,
+    "Santarém": 10
+   },
+   "rho": 0.9151515151515152
+  },
+  "7 critérios: PIB custo, população custo": {
+   "pos": {
+    "Palmas": 1,
+    "Boa Vista": 2,
+    "Manaus": 10,
+    "Ananindeua": 3,
+    "Macapá": 4,
+    "Belém": 7,
+    "Parauapebas": 5,
+    "Rio Branco": 6,
+    "Porto Velho": 8,
+    "Santarém": 9
+   },
+   "rho": 0.6242424242424242
+  },
+  "7 critérios: PIB custo, população benefício": {
+   "pos": {
+    "Palmas": 2,
+    "Boa Vista": 3,
+    "Manaus": 1,
+    "Ananindeua": 5,
+    "Macapá": 6,
+    "Belém": 4,
+    "Parauapebas": 8,
+    "Rio Branco": 7,
+    "Porto Velho": 9,
+    "Santarém": 10
+   },
+   "rho": 0.9151515151515152
+  }
+ },
+ "pm20_belem": [
+  4,
+  5,
+  6
+ ],
+ "pm20_rho": [
+  0.9151515151515152,
+  0.9878787878787878
+ ],
+ "pm20_top3_iguais": 10,
+ "pm20_bottom3_iguais": 10,
+ "coleta_belem": {
+  "0.05": 5,
+  "0.10": 5,
+  "0.15": 5,
+  "0.20": 4,
+  "0.25": 4,
+  "0.30": 5,
+  "0.35": 5,
+  "0.40": 5,
+  "0.45": 5,
+  "0.50": 5,
+  "0.55": 5,
+  "0.60": 5,
+  "0.65": 5,
+  "0.70": 5,
+  "0.75": 5,
+  "0.80": 5
+ },
+ "boot_belem": [
+  4.0,
+  4.0,
+  6.0
+ ],
+ "boot_belem_freq_base": 0.5792,
+ "boot": {
+  "Palmas": [
+   1.0,
+   1.0,
+   2.0
+  ],
+  "Boa Vista": [
+   1.0,
+   2.0,
+   2.0
+  ],
+  "Manaus": [
+   3.0,
+   3.0,
+   3.0
+  ],
+  "Ananindeua": [
+   5.0,
+   6.0,
+   7.0
+  ],
+  "Macapá": [
+   4.0,
+   5.0,
+   6.0
+  ],
+  "Belém": [
+   4.0,
+   4.0,
+   6.0
+  ],
+  "Parauapebas": [
+   5.0,
+   7.0,
+   7.0
+  ],
+  "Rio Branco": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "Porto Velho": [
+   9.0,
+   9.0,
+   9.0
+  ],
+  "Santarém": [
+   10.0,
+   10.0,
+   10.0
+  ]
+ },
+ "dir5_belem": {
+  "1": 0.0,
+  "2": 0.0,
+  "3": 0.0003,
+  "4": 0.26765,
+  "5": 0.40775,
+  "6": 0.16255,
+  "7": 0.0989,
+  "8": 0.0618,
+  "9": 0.00105,
+  "10": 0.0
+ },
+ "dir7_belem": {
+  "1": 0.0,
+  "2": 0.0,
+  "3": 0.0,
+  "4": 0.02605,
+  "5": 0.0947,
+  "6": 0.23815,
+  "7": 0.2234,
+  "8": 0.2032,
+  "9": 0.1968,
+  "10": 0.0177
+ },
+ "dir5_rho_mediana": 0.8787878787878788,
+ "coleta_3o": 59.6,
+ "cenarios": [
+  {
+   "cenário": "Situação de 2024",
+   "coleta": 25.27,
+   "perdas": 58.96,
+   "invest": 78.95,
+   "y": 0.1141613820011403,
+   "SR/PR/FMC": "5/5/4",
+   "posição": 4,
+   "y Palmas": 0.3446332779333061,
+   "y Boa Vista": 0.3074479909344488
+  },
+  {
+   "cenário": "Perdas reduzidas a 40%",
+   "coleta": 25.27,
+   "perdas": 40.0,
+   "invest": 78.95,
+   "y": 0.1391821494145808,
+   "SR/PR/FMC": "4/5/4",
+   "posição": 4,
+   "y Palmas": 0.34292220645814697,
+   "y Boa Vista": 0.3040892425425236
+  },
+  {
+   "cenário": "Coleta ampliada a 50%",
+   "coleta": 50.0,
+   "perdas": 58.96,
+   "invest": 78.95,
+   "y": 0.1479376219667064,
+   "SR/PR/FMC": "4/6/4",
+   "posição": 4,
+   "y Palmas": 0.3392858962621512,
+   "y Boa Vista": 0.30109288130434075
+  },
+  {
+   "cenário": "Coleta 50% e perdas 40%",
+   "coleta": 50.0,
+   "perdas": 40.0,
+   "invest": 78.95,
+   "y": 0.17295838938014688,
+   "SR/PR/FMC": "3/6/3",
+   "posição": 3,
+   "y Palmas": 0.3375748247869921,
+   "y Boa Vista": 0.2977341329124155
+  },
+  {
+   "cenário": "Coleta 50%, perdas 40% e investimento R$ 150",
+   "coleta": 50.0,
+   "perdas": 40.0,
+   "invest": 150.0,
+   "y": 0.20387067639415685,
+   "SR/PR/FMC": "3/6/3",
+   "posição": 3,
+   "y Palmas": 0.3286845492011712,
+   "y Boa Vista": 0.29511419700948466
+  }
+ ],
+ "w_il7": {
+  "C1": 0.19767441860465115,
+  "C2": 0.40697674418604657,
+  "C3": 0.1395348837209303,
+  "C4": 0.052325581395348854,
+  "C5": 0.10465116279069774,
+  "C6": 0.052325581395348854,
+  "C7": 0.046511627906976744
+ },
+ "municipios": [
+  "Palmas",
+  "Boa Vista",
+  "Manaus",
+  "Ananindeua",
+  "Macapá",
+  "Belém",
+  "Parauapebas",
+  "Rio Branco",
+  "Porto Velho",
+  "Santarém"
+ ],
+ "itb_pos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "dematel": {
+  "C1": {
+   "D": 16.37756520482323,
+   "R": 16.508312558195783,
+   "P": 32.88587776301901,
+   "Q": -0.13074735337255206
+  },
+  "C2": {
+   "D": 17.460573902154508,
+   "R": 16.069523540566095,
+   "P": 33.5300974427206,
+   "Q": 1.3910503615884124
+  },
+  "C3": {
+   "D": 17.42352101051301,
+   "R": 16.663397505135816,
+   "P": 34.086918515648826,
+   "Q": 0.7601235053771944
+  },
+  "C4": {
+   "D": 15.274453295306081,
+   "R": 16.371803388873612,
+   "P": 31.646256684179694,
+   "Q": -1.097350093567531
+  },
+  "C5": {
+   "D": 17.12544877935433,
+   "R": 17.11763778416976,
+   "P": 34.24308656352409,
+   "Q": 0.007810995184570402
+  },
+  "C6": {
+   "D": 16.358546033969485,
+   "R": 16.974402583639304,
+   "P": 33.33294861760879,
+   "Q": -0.6158565496698181
+  },
+  "C7": {
+   "D": 15.903016233918096,
+   "R": 16.218047099458367,
+   "P": 32.12106333337646,
+   "Q": -0.3150308655402707
+  }
+ },
+ "dematel_il": {
+  "C1": {
+   "P": 1.7614179468096491,
+   "Q": -0.2771033600497711
+  },
+  "C2": {
+   "P": 2.028625503166911,
+   "Q": -0.6864956902700122
+  },
+  "C3": {
+   "P": 1.7955600888221195,
+   "Q": -1.225114101124614
+  },
+  "C4": {
+   "P": 1.391674126328682,
+   "Q": -0.2318241810852737
+  },
+  "C5": {
+   "P": 2.7564190561952824,
+   "Q": 0.4581409463704016
+  },
+  "C6": {
+   "P": 1.826236461905626,
+   "Q": 0.8093667781921511
+  },
+  "C7": {
+   "P": 1.3541542535480164,
+   "Q": 1.1530296079671183
+  }
+ },
+ "A_med": [
+  [
+   0.0,
+   3.2,
+   3.0,
+   2.8,
+   3.2,
+   3.2,
+   3.2
+  ],
+  [
+   3.4,
+   0.0,
+   3.6,
+   3.0,
+   3.6,
+   3.4,
+   3.0
+  ],
+  [
+   3.4,
+   3.2,
+   0.0,
+   3.4,
+   3.6,
+   3.4,
+   3.0
+  ],
+  [
+   3.0,
+   2.4,
+   3.0,
+   0.0,
+   3.0,
+   3.0,
+   2.8
+  ],
+  [
+   3.2,
+   3.2,
+   3.4,
+   3.2,
+   0.0,
+   3.4,
+   3.2
+  ],
+  [
+   2.8,
+   3.2,
+   3.0,
+   3.2,
+   3.2,
+   0.0,
+   3.2
+  ],
+  [
+   3.0,
+   3.0,
+   3.0,
+   3.0,
+   3.0,
+   3.0,
+   0.0
+  ]
+ ],
+ "acima_alfa": [
+  [
+   "C1",
+   "C3",
+   2.368945991853004
+  ],
+  [
+   "C1",
+   "C5",
+   2.4373614826964363
+  ],
+  [
+   "C1",
+   "C6",
+   2.4181507311078616
+  ],
+  [
+   "C2",
+   "C1",
+   2.5097293706593984
+  ],
+  [
+   "C2",
+   "C3",
+   2.53933199925288
+  ],
+  [
+   "C2",
+   "C4",
+   2.475292678987309
+  ],
+  [
+   "C2",
+   "C5",
+   2.6045086458125066
+  ],
+  [
+   "C2",
+   "C6",
+   2.5766062775640592
+  ],
+  [
+   "C2",
+   "C7",
+   2.4532535664988373
+  ],
+  [
+   "C3",
+   "C1",
+   2.5044519837312853
+  ],
+  [
+   "C3",
+   "C2",
+   2.434378693171332
+  ],
+  [
+   "C3",
+   "C4",
+   2.4850534199326373
+  ],
+  [
+   "C3",
+   "C5",
+   2.5989182812452127
+  ],
+  [
+   "C3",
+   "C6",
+   2.5711872666146873
+  ],
+  [
+   "C3",
+   "C7",
+   2.4481940806030758
+  ],
+  [
+   "C5",
+   "C1",
+   2.4566838626382403
+  ],
+  [
+   "C5",
+   "C2",
+   2.3951774592972797
+  ],
+  [
+   "C5",
+   "C3",
+   2.485879609499869
+  ],
+  [
+   "C5",
+   "C4",
+   2.4376599973518798
+  ],
+  [
+   "C5",
+   "C6",
+   2.5296471366506577
+  ],
+  [
+   "C5",
+   "C7",
+   2.415955201777314
+  ],
+  [
+   "C6",
+   "C3",
+   2.3663373345970022
+  ],
+  [
+   "C6",
+   "C5",
+   2.434556580173086
+  ]
+ ],
+ "estab_sinal": {
+  "C1": 4,
+  "C2": 5,
+  "C3": 5,
+  "C4": 5,
+  "C5": 3,
+  "C6": 5,
+  "C7": 4
+ },
+ "qual": {
+  "E1": {
+   "perfil": "Universidade/pesquisa",
+   "experiencia": "6 a 10 anos",
+   "DEMATEL_media": 3.8095238095,
+   "DEMATEL_dp": 0.5450249115,
+   "pct_nota_4": 0.880952381,
+   "pct_nota_3_ou_4": 0.9285714286,
+   "linhas_constantes": 4,
+   "notas_usadas": "234",
+   "melhor": "C7",
+   "pior": "C6",
+   "aBW_no_vetor_BO": 2,
+   "aBW_no_vetor_OW": 9,
+   "pior_contra_pior": 1,
+   "melhor_contra_melhor": 1,
+   "CR_entrada_min": 1.0,
+   "xi_L": 0.3726415094
+  },
+  "E2": {
+   "perfil": "Movimento social/sociedade civil",
+   "experiencia": "Menos de 2 anos",
+   "DEMATEL_media": 3.5,
+   "DEMATEL_dp": 0.9063269672,
+   "pct_nota_4": 0.7142857143,
+   "pct_nota_3_ou_4": 0.8333333333,
+   "linhas_constantes": 1,
+   "notas_usadas": "0234",
+   "melhor": "C1",
+   "pior": "C6",
+   "aBW_no_vetor_BO": 1,
+   "aBW_no_vetor_OW": 9,
+   "pior_contra_pior": 1,
+   "melhor_contra_melhor": 1,
+   "CR_entrada_min": 0.5,
+   "xi_L": 0.192139738
+  },
+  "E3": {
+   "perfil": "Universidade/pesquisa",
+   "experiencia": "Menos de 2 anos",
+   "DEMATEL_media": 3.4285714286,
+   "DEMATEL_dp": 0.7284313591,
+   "pct_nota_4": 0.5714285714,
+   "pct_nota_3_ou_4": 0.8571428571,
+   "linhas_constantes": 7,
+   "notas_usadas": "234",
+   "melhor": "C3",
+   "pior": "C6",
+   "aBW_no_vetor_BO": 4,
+   "aBW_no_vetor_OW": 5,
+   "pior_contra_pior": 1,
+   "melhor_contra_melhor": 1,
+   "CR_entrada_min": 0.75,
+   "xi_L": 0.0866425993
+  },
+  "E4": {
+   "perfil": "Movimento social/sociedade civil",
+   "experiencia": "Menos de 2 anos",
+   "DEMATEL_media": 3.5952380952,
+   "DEMATEL_dp": 0.4908459078,
+   "pct_nota_4": 0.5952380952,
+   "pct_nota_3_ou_4": 1.0,
+   "linhas_constantes": 6,
+   "notas_usadas": "34",
+   "melhor": "C7",
+   "pior": "C6",
+   "aBW_no_vetor_BO": 5,
+   "aBW_no_vetor_OW": 3,
+   "pior_contra_pior": 3,
+   "melhor_contra_melhor": 1,
+   "CR_entrada_min": 0.5,
+   "xi_L": 0.1411764706
+  },
+  "E5": {
+   "perfil": "Universidade/pesquisa",
+   "experiencia": "Menos de 2 anos",
+   "DEMATEL_media": 1.380952381,
+   "DEMATEL_dp": 0.4856209061,
+   "pct_nota_4": 0.0,
+   "pct_nota_3_ou_4": 0.0,
+   "linhas_constantes": 0,
+   "notas_usadas": "12",
+   "melhor": "C3",
+   "pior": "C7",
+   "aBW_no_vetor_BO": 2,
+   "aBW_no_vetor_OW": 2,
+   "pior_contra_pior": 3,
+   "melhor_contra_melhor": 1,
+   "CR_entrada_min": 2.0,
+   "xi_L": 0.0666666667
+  }
+ },
+ "pesos_ind": {
+  "E1": {
+   "C1": 0.09433962264150944,
+   "C2": 0.09433962264150944,
+   "C3": 0.09433962264150944,
+   "C4": 0.09433962264150944,
+   "C5": 0.09433962264150944,
+   "C6": 0.051886792452830184,
+   "C7": 0.47641509433962265,
+   "xi": 0.3726415094339623
+  },
+  "E2": {
+   "C1": 0.222707423580786,
+   "C2": 0.08296943231441048,
+   "C3": 0.08296943231441048,
+   "C4": 0.41484716157205237,
+   "C5": 0.08296943231441048,
+   "C6": 0.03056768558951965,
+   "C7": 0.08296943231441048,
+   "xi": 0.19213973799126635
+  },
+  "E3": {
+   "C1": 0.24909747292418777,
+   "C2": 0.24909747292418777,
+   "C3": 0.21660649819494587,
+   "C4": 0.10108303249097474,
+   "C5": 0.07581227436823106,
+   "C6": 0.03249097472924188,
+   "C7": 0.07581227436823106,
+   "xi": 0.08664259927797835
+  },
+  "E4": {
+   "C1": 0.1058823529411765,
+   "C2": 0.10588235294117648,
+   "C3": 0.1058823529411765,
+   "C4": 0.1058823529411765,
+   "C5": 0.1058823529411765,
+   "C6": 0.0823529411764706,
+   "C7": 0.3882352941176471,
+   "xi": 0.1411764705882353
+  },
+  "E5": {
+   "C1": 0.13333333333333336,
+   "C2": 0.2,
+   "C3": 0.2,
+   "C4": 0.13333333333333336,
+   "C5": 0.13333333333333336,
+   "C6": 0.13333333333333333,
+   "C7": 0.06666666666666667,
+   "xi": 0.06666666666666668
+  }
+ },
+ "X7": [
+  [
+   98.03,
+   77.42,
+   69.98,
+   29.42,
+   147.27,
+   46.8082,
+   302.692
+  ],
+  [
+   96.97,
+   92.01,
+   100.0,
+   57.75,
+   43.4,
+   44.0986,
+   413.486
+  ],
+  [
+   97.13,
+   32.35,
+   22.78,
+   45.25,
+   123.15,
+   61.8552,
+   2063.689
+  ],
+  [
+   39.39,
+   37.27,
+   27.28,
+   26.4,
+   22.28,
+   23.965,
+   478.778
+  ],
+  [
+   76.05,
+   14.94,
+   23.82,
+   37.84,
+   106.07,
+   41.7012,
+   442.933
+  ],
+  [
+   88.18,
+   25.27,
+   24.95,
+   58.96,
+   78.95,
+   31.1002,
+   1303.403
+  ],
+  [
+   90.26,
+   20.71,
+   41.54,
+   70.68,
+   45.12,
+   98.6464,
+   267.836
+  ],
+  [
+   46.74,
+   25.07,
+   44.53,
+   53.35,
+   8.99,
+   35.5332,
+   364.756
+  ],
+  [
+   30.74,
+   8.69,
+   19.72,
+   41.69,
+   61.19,
+   55.1701,
+   460.434
+  ],
+  [
+   44.93,
+   3.28,
+   9.26,
+   57.0,
+   35.24,
+   26.1548,
+   331.942
+  ]
+ ],
+ "itb_partial": [
+  {
+   "index": "Palmas",
+   "nota (S Boa Vista = 2)": 8.466,
+   "nota (S Boa Vista = 3)": 8.466,
+   "nota (S Boa Vista = 4)": 8.466,
+   "posição (S = 2)": 1,
+   "posição (S = 3)": 1,
+   "posição (S = 4)": 1,
+   "Trata Brasil (entre os 10)": 1
+  },
+  {
+   "index": "Boa Vista",
+   "nota (S Boa Vista = 2)": 7.629,
+   "nota (S Boa Vista = 3)": 7.869,
+   "nota (S Boa Vista = 4)": 8.109,
+   "posição (S = 2)": 2,
+   "posição (S = 3)": 2,
+   "posição (S = 4)": 2,
+   "Trata Brasil (entre os 10)": 2
+  },
+  {
+   "index": "Manaus",
+   "nota (S Boa Vista = 2)": 4.263,
+   "nota (S Boa Vista = 3)": 4.263,
+   "nota (S Boa Vista = 4)": 4.263,
+   "posição (S = 2)": 3,
+   "posição (S = 3)": 3,
+   "posição (S = 4)": 3,
+   "Trata Brasil (entre os 10)": 3
+  },
+  {
+   "index": "Ananindeua",
+   "nota (S Boa Vista = 2)": 4.196,
+   "nota (S Boa Vista = 3)": 4.196,
+   "nota (S Boa Vista = 4)": 4.196,
+   "posição (S = 2)": 4,
+   "posição (S = 3)": 4,
+   "posição (S = 4)": 4,
+   "Trata Brasil (entre os 10)": 4
+  },
+  {
+   "index": "Macapá",
+   "nota (S Boa Vista = 2)": 3.294,
+   "nota (S Boa Vista = 3)": 3.294,
+   "nota (S Boa Vista = 4)": 3.294,
+   "posição (S = 2)": 6,
+   "posição (S = 3)": 6,
+   "posição (S = 4)": 6,
+   "Trata Brasil (entre os 10)": 5
+  },
+  {
+   "index": "Belém",
+   "nota (S Boa Vista = 2)": 3.44,
+   "nota (S Boa Vista = 3)": 3.44,
+   "nota (S Boa Vista = 4)": 3.44,
+   "posição (S = 2)": 5,
+   "posição (S = 3)": 5,
+   "posição (S = 4)": 5,
+   "Trata Brasil (entre os 10)": 6
+  },
+  {
+   "index": "Parauapebas",
+   "nota (S Boa Vista = 2)": 2.798,
+   "nota (S Boa Vista = 3)": 2.798,
+   "nota (S Boa Vista = 4)": 2.798,
+   "posição (S = 2)": 7,
+   "posição (S = 3)": 7,
+   "posição (S = 4)": 7,
+   "Trata Brasil (entre os 10)": 7
+  },
+  {
+   "index": "Rio Branco",
+   "nota (S Boa Vista = 2)": 2.646,
+   "nota (S Boa Vista = 3)": 2.646,
+   "nota (S Boa Vista = 4)": 2.646,
+   "posição (S = 2)": 8,
+   "posição (S = 3)": 8,
+   "posição (S = 4)": 8,
+   "Trata Brasil (entre os 10)": 8
+  },
+  {
+   "index": "Porto Velho",
+   "nota (S Boa Vista = 2)": 2.311,
+   "nota (S Boa Vista = 3)": 2.311,
+   "nota (S Boa Vista = 4)": 2.311,
+   "posição (S = 2)": 9,
+   "posição (S = 3)": 9,
+   "posição (S = 4)": 9,
+   "Trata Brasil (entre os 10)": 9
+  },
+  {
+   "index": "Santarém",
+   "nota (S Boa Vista = 2)": 1.612,
+   "nota (S Boa Vista = 3)": 1.612,
+   "nota (S Boa Vista = 4)": 1.612,
+   "posição (S = 2)": 10,
+   "posição (S = 3)": 10,
+   "posição (S = 4)": 10,
+   "Trata Brasil (entre os 10)": 10
+  }
+ ]
+}
