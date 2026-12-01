@@ -23,7 +23,7 @@ O DEMATEL mapeia causa e efeito entre os critérios, o BWM gera os pesos e o MUL
 
 ```bash
 pip install numpy scipy pandas matplotlib jupyter
-jupyter lab analise_saneamento_belem.ipynb
+jupyter lab notebook/analise_saneamento_belem.ipynb
 ```
 
 O notebook lê `../dados` e grava em `../resultados` e `../artigo/figuras`.
