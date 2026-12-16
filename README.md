@@ -2,7 +2,7 @@
 
 Notebook do artigo **"Sanitation Performance of Belém in the Brazilian North Region: A DEMATEL–BWM–MULTIMOORA Assessment with a Pilot Expert Panel"** (submetido ao JIDMIS), desenvolvido na disciplina *Modelos de Decisão Multicritério* (PPGEE/UFPA).
 
-Autores: AJ, FN, JF e MS.
+Autores: Acknowledgements removed for blind review, Acknowledgements removed for blind review, Acknowledgements removed for blind review e Acknowledgements removed for blind review.
 
 ## Objetivo
 
