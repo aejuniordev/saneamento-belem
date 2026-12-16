@@ -2,7 +2,7 @@
 
 Notebook do artigo **"Sanitation Performance of the City of Belém in the Brazilian North Region: A DEMATEL–BWM–MULTIMOORA Assessment with a Pilot Expert Panel"**.
 
-Autores: Acknowledgements removed for blind review, Acknowledgements removed for blind review, Acknowledgements removed for blind review e Acknowledgements removed for blind review.
+Autores: omitidos para revisão cega.
 
 ## Objetivo
 
