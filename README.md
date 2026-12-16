@@ -1,6 +1,6 @@
 # Saneamento em Belém: DEMATEL, BWM e MULTIMOORA
 
-Notebook do artigo **"Sanitation Performance of Belém in the Brazilian North Region: A DEMATEL–BWM–MULTIMOORA Assessment with a Pilot Expert Panel"** (submetido ao JIDMIS), desenvolvido na disciplina *Modelos de Decisão Multicritério* (PPGEE/UFPA).
+Notebook do artigo **"Sanitation Performance of the City of Belém in the Brazilian North Region: A DEMATEL–BWM–MULTIMOORA Assessment with a Pilot Expert Panel"**.
 
 Autores: Acknowledgements removed for blind review, Acknowledgements removed for blind review, Acknowledgements removed for blind review e Acknowledgements removed for blind review.
 
